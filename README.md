@@ -1,12 +1,14 @@
 # 戒界 Android 体验版下载
 
-当前最新版本：**0.1.22-experience**（2026-12-14）。请直接覆盖安装旧版，保留本机记录，不要先卸载。
+当前最新版本：**0.1.23-experience**（2026-12-14）。请直接覆盖安装旧版，保留本机记录，不要先卸载。
 
 [点击下载最新版体验 APK](https://github.com/afeiAIGC/jiejie-downloads/releases/latest/download/jiejie-android-0.1.1.apk)
 
 [安装说明及版本记录](https://github.com/afeiAIGC/jiejie-downloads/releases/latest)
 
-Android 8.0 及以上，约363 MB（346 MiB）；无需付费。微信内无法下载时请在浏览器打开。
+Android 8.0 及以上，约362 MB（345 MiB）；免费下载，会员可选购。微信内无法下载时请在浏览器打开。
+
+登录后进入「我的 → 戒界会员」，可通过支付宝一次性开通月卡（15 元 / 30 天）或年卡（99 元 / 365 天）。支付成功后返回戒界查看有效期，换机登录原账号即可恢复。到期不自动续费。
 
 「我的小队」新增会员礼盒。新朋友注册后 7 天内用你的专属码首次入队，在本队累计打卡 3 天，送你 3 天会员。
 
